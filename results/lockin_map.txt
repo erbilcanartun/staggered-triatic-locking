@@ -1,0 +1,72 @@
+PART 3. The L3 phase and its neighbours in the plane (J, K) = (cos phi, sin phi)/T
+
+Edges of L3 in phi (degrees) against temperature. Last column: width in the
+ground-state angle t0 = arccos(J/4|K|) between the two edges, divided by the
+low-temperature law 2 x_c sigma, sigma = 1/(2 sqrt|K| sin t0), x_c = 7.04612e-4
+    T        lower edge      upper edge      width        width(t0) / law
+  0.005   -26.6560149   -26.6526091   3.406e-03    0.9914
+  0.010   -26.7471308   -26.7423282   4.803e-03    0.9826
+  0.020   -26.9325913   -26.9258438   6.748e-03    0.9644
+  0.050   -27.5211915   -27.5108197   1.037e-02    0.9029
+  0.100   -28.6541612   -28.6407168   1.344e-02    0.7725
+  0.150   -29.9834702   -29.9682341   1.524e-02    0.6629
+  0.200   -31.3338827   -31.3167544   1.713e-02    0.6010
+  0.250   -32.5787850   -32.5569789   2.181e-02    0.6435
+  0.300   -33.7138767   -33.6621245   5.175e-02    1.3232
+  0.320   -34.1661042   -34.0544433   1.117e-01    2.7123
+  0.340   -34.6543008   -34.3882399   2.661e-01    6.1570
+  0.360   -35.1707300   -34.6766018   4.941e-01    10.9209
+  0.380   -35.6745638   -34.9882972   6.863e-01    14.5095
+
+Top of the canted region (a antinematic, c canted, 3 L3, F ferromagnetic, . disordered)
+scan in phi from -38.5 to -33.5 in steps of 0.05, with the bisected boundaries
+T = 0.3600  ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc3333333333cccccccccccFFFFFFFFFFFFF
+            C|L3 -35.170730; L3|C -34.676602; C|F -34.118807
+T = 0.3700  aaaaaaaaaaaacccccccccccccccccccccccccccccccccccccccccccccccccc333333333333ccccccFFFFFFFFFFFFFFFFFFFFF
+            AN|C -37.910213; C|L3 -35.426775; L3|C -34.823275; C|F -34.527139
+T = 0.3800  aaaaaaaaaaaaaaaaaaaaaaaaacccccccccccccccccccccccccccccccc33333333333333cFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            AN|C -37.288691; C|L3 -35.674564; L3|C -34.988297; C|F -34.936596
+T = 0.3840  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaccccccccccccccccccccccccc3333333333333.FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            AN|C -37.033860; C|L3 -35.770126; L3|D -35.110485; D|F -35.065237
+T = 0.3880  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacccccccccccccccccc33333333333....FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            AN|C -36.767613; C|L3 -35.863037; L3|D -35.338449; D|F -35.105654
+T = 0.3920  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacccccccccc3333333..........FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            AN|C -36.478589; C|L3 -35.952654; L3|D -35.615742; D|F -35.135740
+T = 0.3960  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac.................FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            AN|C -36.068111; C|L3 -36.036695; L3|D -36.006439; D|F -35.161176
+T = 0.4000  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...................FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            AN|D -36.132561; D|F -35.183607
+T = 0.4100  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.......................FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            AN|D -36.371228; D|F -35.230377
+T = 0.4400  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa..................................FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            AN|D -37.047183; D|F -35.309820
+T = 0.4800  aaaaaaaaaaaa.....................................................FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            AN|D -37.919211; D|F -35.288144
+
+Lower meeting region: phi from -35.20 to -34.85 in steps of 0.005
+T = 0.3800  3333333333333333333333333333333333333333333ccccccccccFFFFFFFFFFFFFFFFFF
+            L3|C -34.988297; C|F -34.936596
+T = 0.3810  333333333333333333333333333333333333333ccccccFFFFFFFFFFFFFFFFFFFFFFFFFF
+            L3|C -35.007436; C|F -34.977629
+T = 0.3820  33333333333333333333333333333333333ccFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            L3|C -35.028134; C|F -35.018484
+T = 0.3825  333333333333333333333333333333333FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            L3|C -35.039861; C|F -35.038668
+T = 0.3830  3333333333333333333333333333..FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            L3|D -35.060838; D|F -35.050603
+T = 0.3840  333333333333333333.........FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+            L3|D -35.110485; D|F -35.065237
+the canted strip between L3 and F closes at T = 0.38257 (linear extrapolation of its width); the disordered strip opens at T = 0.38271; phi = -35.047
+
+Upper meeting region: phi from -36.20 to -35.90 in steps of 0.005
+T = 0.3950  ccccccccccccccccccccccccccccccccccccc333333333333333333333333
+            C|L3 -36.016622
+T = 0.3955  aaaaaaaaaaaaccccccccccccccccccccccc33333333333333333.........
+            AN|C -36.142565; C|L3 -36.026819; L3|D -35.940337
+T = 0.3960  aaaaaaaaaaaaaaaaaaaaaaaaaaacccccc333333......................
+            AN|C -36.068111; C|L3 -36.036695; L3|D -36.006439
+T = 0.3965  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa..............................
+            AN|D -36.047374
+T = 0.3970  aaaaaaaaaaaaaaaaaaaaaaaaaaaaa................................
+            AN|D -36.059378
+the canted strip between AN and L3 closes at T = 0.39619; the L3 strip closes at T = 0.39627; phi = -36.037

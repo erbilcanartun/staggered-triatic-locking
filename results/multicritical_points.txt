@@ -1,0 +1,40 @@
+PART 2. The two points where the canted phase ends
+
+M1: Newton's method started from the flow near (-35.0426384, 0.3826004), residual 1.6e-15
+fixed function M1: c_1..c_6 = +0.357852 -0.055158 -0.350356 -0.137365 -0.007190 +0.058187;  largest |c_n| beyond n = 40: 5.9e-17
+    eigenvalues: +2.74288 +2.31549 +0.36896 +0.07880 +0.05943 +0.01183
+    relevant: lambda = 2.74288, y = 0.91844, 1/y = 1.0888, lambda = 2.31549, y = 0.76426, 1/y = 1.3085
+    two relevant eigenvalues; ratio of the exponents y_1/y_2 = 1.2017
+    position in the plane:
+      after matching at step  5: phi = -35.042631046003, T = 0.382600187595
+      after matching at step  7: phi = -35.042637419681, T = 0.382600387531
+      after matching at step  9: phi = -35.042637441109, T = 0.382600388160
+      after matching at step 11: phi = -35.042637441184, T = 0.382600388162
+      after matching at step 13: phi = -35.042637441184, T = 0.382600388162
+      after matching at step 15: phi = -35.042637441184, T = 0.382600388162
+      after matching at step 17: phi = -35.042637441184, T = 0.382600388162
+      after matching at step 19: phi = -35.042637441184, T = 0.382600388162
+      after matching at step 21: phi = -35.042637441184, T = 0.382600388162
+    M1 = (phi, T) = (-35.042637441, 0.3826003882),  (J, K) = (2.1398958, -1.5007456);  other order: (J, K)/9 = (0.2377662, -0.1667495)
+    distance of the flow from the fixed function, steps 4, 8, 12, 16, 20: 1.8e-02 1.8e-04 3.3e-06 6.2e-08 5.8e-08
+    phases on a circle of radius 0.02 deg (96 points, counterclockwise from +phi): FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF.......3333333333333333333333333333333333333333333ccccFFFFFFFFF
+    phases on a circle of radius 0.005 deg (96 points, counterclockwise from +phi): FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF.....333333333333333333333333333333333333333333333cccFFFFFFFFF
+M2: Newton's method started from the flow near (-36.0401207, 0.3961858228), residual 2.2e-16
+fixed function M2: c_1..c_6 = +0.098266 -0.347692 -0.346954 +0.039415 +0.123438 +0.052072;  largest |c_n| beyond n = 40: 1.5e-16
+    eigenvalues: +2.65632 +2.52285 +0.31432 +0.14150 +0.06815 +0.02613
+    relevant: lambda = 2.65632, y = 0.88925, 1/y = 1.1245, lambda = 2.52285, y = 0.84232, 1/y = 1.1872
+    two relevant eigenvalues; ratio of the exponents y_1/y_2 = 1.0557
+    position in the plane:
+      after matching at step  5: phi = -36.040121033825, T = 0.396185574355
+      after matching at step  7: phi = -36.040120700348, T = 0.396185822604
+      after matching at step  9: phi = -36.040120699469, T = 0.396185822780
+      after matching at step 11: phi = -36.040120699468, T = 0.396185822781
+      after matching at step 13: phi = -36.040120699468, T = 0.396185822781
+      after matching at step 15: phi = -36.040120699468, T = 0.396185822781
+      after matching at step 17: phi = -36.040120699468, T = 0.396185822781
+      after matching at step 19: phi = -36.040120699468, T = 0.396185822781
+      after matching at step 21: phi = -36.040120699468, T = 0.396185822781
+    M2 = (phi, T) = (-36.040120699, 0.3961858228),  (J, K) = (2.0409746, -1.4850395);  other order: (J, K)/9 = (0.2267750, -0.1650044)
+    distance of the flow from the fixed function, steps 4, 8, 12, 16, 20: 3.4e-02 1.4e-04 1.4e-06 1.4e-08 2.7e-08
+    phases on a circle of radius 0.02 deg (96 points, counterclockwise from +phi): ...................................aaaaaaaaaaaaaaaaaccccccccccccccccccccccccccccc3333333333333..
+    phases on a circle of radius 0.005 deg (96 points, counterclockwise from +phi): ..................................aaaaaaaaaaaaaaaaaaccccccccccccccccccccccccccccc33333333333333.

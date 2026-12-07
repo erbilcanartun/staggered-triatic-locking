@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+/results/plane.csv
+/results/plane.txt
+/results/lockin_*.txt
+!/results/lockin_map.txt
+/results/multicritical_lines.txt
+/results/boundary_*.txt
+/results/commensurate_*.txt
+/results/generality.txt
+/results/thermal_powers.txt
+/results/cubic_locus_report.txt
